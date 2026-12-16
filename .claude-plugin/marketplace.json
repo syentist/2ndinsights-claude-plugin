@@ -1,0 +1,21 @@
+{
+  "name": "2ndinsights",
+  "owner": {
+    "name": "Syentist Lab Inc.",
+    "email": "contact@2ndinsights.com"
+  },
+  "metadata": {
+    "description": "2ND INSIGHTS plugins for Claude: sold ranges for second-hand luxury handbags and watches.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "2ndinsights",
+      "source": "./plugins/2ndinsights",
+      "description": "Price second-hand luxury handbags and watches from verified sales: sold range, suggested ask, and buyout. Read only.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["pricing", "luxury", "resale", "consignment", "handbags", "watches"]
+    }
+  ]
+}

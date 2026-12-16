@@ -1,0 +1,14 @@
+{
+  "name": "2ndinsights",
+  "version": "1.0.0",
+  "description": "Price second-hand luxury handbags and watches from verified sales: sold range, suggested ask, and buyout. Read only.",
+  "author": {
+    "name": "Syentist Lab Inc.",
+    "email": "contact@2ndinsights.com",
+    "url": "https://2ndinsights.com"
+  },
+  "homepage": "https://2ndinsights.com/blog/use-2nd-insights-in-claude",
+  "repository": "https://github.com/syentist/2ndinsights-claude-plugin",
+  "license": "UNLICENSED",
+  "keywords": ["pricing", "luxury", "resale", "consignment", "handbags", "watches", "mcp"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "2ndinsights": {
+      "type": "http",
+      "url": "https://app.2ndinsights.com/mcp"
+    }
+  }
+}
