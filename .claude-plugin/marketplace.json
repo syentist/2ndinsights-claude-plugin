@@ -6,16 +6,23 @@
   },
   "metadata": {
     "description": "2ND INSIGHTS plugins for Claude: sold ranges for second-hand luxury handbags and watches.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "2ndinsights",
       "source": "./plugins/2ndinsights",
       "description": "Price second-hand luxury handbags and watches from verified sales: sold range, suggested ask, and buyout. Read only.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "productivity",
-      "keywords": ["pricing", "luxury", "resale", "consignment", "handbags", "watches"]
+      "keywords": [
+        "pricing",
+        "luxury",
+        "resale",
+        "consignment",
+        "handbags",
+        "watches"
+      ]
     }
   ]
 }

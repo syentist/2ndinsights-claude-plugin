@@ -2,6 +2,8 @@
 
 Price second-hand luxury handbags and watches from verified sales, inside Claude. Ask what a piece sells for and get the sold range, a suggested window ask, and a cash buyout. The plugin only reads: it cannot change quotes, inventory, or billing.
 
+The plugin lives in [`plugins/2ndinsights`](plugins/2ndinsights); its README has the details.
+
 ## Install in Claude Code
 
 ```
